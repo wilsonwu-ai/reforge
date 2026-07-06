@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "reforge"
+version = "0.0.1"
+description = "A self-repairing harness for production LLM agents."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Wilson Wu" }]
+keywords = ["llm", "agents", "observability", "evals", "self-healing", "regression"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/reforge"]
+
+[tool.ruff]
+line-length = 100
